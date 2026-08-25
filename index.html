@@ -169,35 +169,38 @@
         </div>
 
         <script>
+             $(function(){
+
             
-            if($('.roadMapSlide').length <= 0){ return; }
-            var roadMapSlideWrap;
-            var roadSlideTxt = ['진단', '예측', '향상', '관리'];
-            var roadSlideTrace = ['TYR002291', 'TYR002292', 'TYR002293', 'TYR002294'];
-            var roadSlideTraceEtc = ['메인 로드맵탭진단', '메인 로드맵탭예측', '메인 로드맵탭향상', '메인 로드맵탭관리'];
-            $('.roadMapSlide').each(function(){
-                var _this = $(this).find('.slide');
-                roadMapSlideWrap = new Swiper(_this, {
-                    loop : false,
-                    paginationClickable : true,
-                    spaceBetween : 16,
-                    slidesPerView : 'auto',
-                    resistanceRatio : 0,    //처음과 마지막 흔들림
-                    autoHeight : true,
-                    pagination : {
-                        el : $(this).find('.pagination > .bullet'),
-                        bulletElement : 'a span',
-                        bulletActiveClass : 'on',
-                        renderBullet : function(idx, obj, e){
-                            //return '<a href="#" class="' + obj + '"><span>' +  (roadSlideTxt[idx]) + '</span></a>';
-                            return '<button class=" ' + obj + ' " onclick="fncSetTraceLog(\'' + roadSlideTrace[idx] + '\',\'' + roadSlideTraceEtc[idx] + '\',\'sc6227694201\');"><span>' + (roadSlideTxt[idx]) + '</span></button>';
+                if($('.roadMapSlide').length <= 0){ return; }
+                var roadMapSlideWrap;
+                var roadSlideTxt = ['진단', '예측', '향상', '관리'];
+                var roadSlideTrace = ['TYR002291', 'TYR002292', 'TYR002293', 'TYR002294'];
+                var roadSlideTraceEtc = ['메인 로드맵탭진단', '메인 로드맵탭예측', '메인 로드맵탭향상', '메인 로드맵탭관리'];
+                $('.roadMapSlide').each(function(){
+                    var _this = $(this).find('.slide');
+                    roadMapSlideWrap = new Swiper(_this, {
+                        loop : false,
+                        paginationClickable : true,
+                        spaceBetween : 16,
+                        slidesPerView : 'auto',
+                        resistanceRatio : 0,    //처음과 마지막 흔들림
+                        autoHeight : true,
+                        pagination : {
+                            el : $(this).find('.pagination > .bullet'),
+                            bulletElement : 'a span',
+                            bulletActiveClass : 'on',
+                            renderBullet : function(idx, obj, e){
+                                //return '<a href="#" class="' + obj + '"><span>' +  (roadSlideTxt[idx]) + '</span></a>';
+                                return '<button class=" ' + obj + ' " onclick="fncSetTraceLog(\'' + roadSlideTrace[idx] + '\',\'' + roadSlideTraceEtc[idx] + '\',\'sc6227694201\');"><span>' + (roadSlideTxt[idx]) + '</span></button>';
+                            },
+                            clickable : true,
                         },
-                        clickable : true,
-                    },
-                    autoplay : false,
-                    speed : 300,
+                        autoplay : false,
+                        speed : 300,
+                    });
+                    roadMapSlideWrap.slideTo(1);
                 });
-                roadMapSlideWrap.slideTo(1);
             });
         </script>
 
