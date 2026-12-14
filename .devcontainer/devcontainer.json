@@ -1,10 +1,6 @@
 {
-  "name": "Ponytail Codespaces Sample",
-  "image": "mcr.microsoft.com/devcontainers/javascript-node:22",
-  "customizations": {
-    "vscode": {
-      "extensions": ["dbaeumer.vscode-eslint"]
-    }
-  },
-  "postCreateCommand": "node --version && npm --version"
+  "name": "Fox Portfolio",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "forwardPorts": [8000],
+  "postCreateCommand": "python3 --version"
 }

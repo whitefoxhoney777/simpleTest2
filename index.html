@@ -1,211 +1,131 @@
-
 <!doctype html>
 <html lang="ko">
-	<head>
-		
-        <meta charset="UTF-8">
-        <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-        <meta http-equiv="X-UA-Compatible" content="IE=edge">
-        <meta name="viewport" content="width=device-width initial-scale=1.0 minimum-scale=1.0 maximum-scale=1.0 user-scalable=no">
-        <title></title>
-        <link rel="stylesheet" type="text/css" href="https://test.allcredit.co.kr:3443/m/style/css/style.css">
-		<style>
-			/* .roadMapArea .pagination > .bullet button span{margin:0 -0.1px;} */
-		</style>
-        <script type="text/javascript" src="https://test.allcredit.co.kr:3443/d/js/plugins/jquery-3.7.1.min.js"></script>
-        <script type="text/javascript" src="https://test.allcredit.co.kr:3443/d/js/plugins/jquery-migrate-3.3.2.js"></script>
-        <script type="text/javascript" src="https://test.allcredit.co.kr:3443/m/js/lib/plugins.js"></script>
-    </head>
-    <body>
-       <div class="roadMapArea">
-            <div class="roadMapSlide">
-                <div class="slide">
-                    <ul class="swiper-wrapper">
-                        <li class="swiper-slide"> <!-- 진단 -->
-                            <ul class="roadMap">
-                                <li>
-                                    <a href="#" onclick="fncSetTraceLog('TYR002295','메인 로드맵진단신용향상무료진단','sc6227694201');fncScreenPageLink('sc6861415107'); return false;">
-                                        <i class="ico"><img src="/m/img/main/ico_roadmap_0101.png" alt=""></i>
-                                        <strong class="tit">‘이것’부터 고쳐야 신용 상승 가능!</strong>
-                                        <span class="txt">신용향상 무료진단</span>
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="#" onclick="fncSetTraceLog('TYR002296','메인 로드맵진단금융거래가능성진단','sc6227694201');fncScreenPageLink('sc2971658145'); return false;">
-                                        <i class="ico"><img src="/m/img/main/ico_roadmap_0102.png" alt=""></i>
-                                        <strong class="tit">내 신용으로 카드/대출 발급 가능?</strong>
-                                        <span class="txt">금융거래가능성진단</span>
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="#" onclick="fncSetTraceLog('TYR002297','메인 로드맵진단신용위험도진단','sc6227694201');fncScreenPageLink('sc4941740667'); return false;">
-                                        <i class="ico"><img src="/m/img/main/ico_roadmap_0103.png" alt=""></i>
-                                        <strong class="tit">금융기관에서 보는 내 연체위험도는?</strong>
-                                        <span class="txt">신용위험도진단</span>
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="#" onclick="fncSetTraceLog('TYR002298','메인 로드맵진단부채위험도무료진단','sc6227694201');fncScreenPageLink('sc4233232257'); return false;">
-                                        <i class="ico"><img src="/m/img/main/ico_roadmap_0104.png" alt=""></i>
-                                        <strong class="tit">우리 가계 부채, 적정한걸까?</strong>
-                                        <span class="txt">부채위험도 무료진단</span>
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="#" onclick="fncSetTraceLog('TYR002299','메인 로드맵진단대출이자율무료진단','sc6227694201');fncScreenPageLink('sc1535999399'); return false;">
-                                        <i class="ico"><img src="/m/img/main/ico_roadmap_0105.png" alt=""></i>
-                                        <strong class="tit">내 점수에 맞는 평균 이자율은? </strong>
-                                        <span class="txt">대출이자율 무료진단</span>
-                                    </a>
-                                </li>
-                            </ul>
-                        </li>
-                        <li class="swiper-slide"> <!-- 예측 -->
-                            <ul class="roadMap">
-                                <li>
-                                    <a href="#" onclick="fncSetTraceLog('TYR002300','메인 로드맵예측한눈에보는신용예측','sc6227694201');fncScreenPageLink('sc3165249577'); return false;">
-                                        <i class="ico"><img src="/m/img/main/ico_roadmap_0201.png" alt=""></i>
-                                        <strong class="tit">내 점수 어떻게 변할지 한눈에 보려면?</strong>
-                                        <span class="txt">한눈에 보는 신용예측</span>
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="#" onclick="fncSetTraceLog('TYR002301','메인 로드맵예측DSR계산기','sc6227694201');fncScreenPageLink('sc7389042372'); return false;">
-                                        <i class="ico"><img src="/m/img/main/ico_roadmap_0202.png" alt=""></i>
-                                        <strong class="tit">스트레스DSR 반영한 내 대출 한도는?</strong>
-                                        <span class="txt">DSR계산기</span>
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="#" onclick="fncSetTraceLog('TYR002302','메인 로드맵예측신용시뮬레이터','sc6227694201');fncScreenPageLink('sc9392211546'); return false;">
-                                        <i class="ico"><img src="/m/img/main/ico_roadmap_0203.png" alt=""></i>
-                                        <strong class="tit">내 신용점수 얼마나 올라갈까?</strong>
-                                        <span class="txt">신용 시뮬레이터</span>
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="#" onclick="fncSetTraceLog('TYR002303','메인 로드맵예측스마트금리비교','sc6227694201');fncScreenPageLink('sc8960521773'); return false;">
-                                        <i class="ico"><img src="/m/img/main/ico_roadmap_0204.png" alt=""></i>
-                                        <strong class="tit">지금 대출받으면 내 금리는?</strong>
-                                        <span class="txt">스마트 금리 비교</span>
-                                    </a>
-                                </li>
-                            </ul>
-                        </li>
-                        <li class="swiper-slide"> <!-- 향상 -->
-                            <ul class="roadMap">
-                                <li>
-                                    <a href="#" onclick="fncSetTraceLog('TYR002304','메인 로드맵향상마이데이터등록','sc6227694201');fncScreenPageLink('sc6214251325'); return false;">
-                                        <i class="ico"><img src="/m/img/main/ico_roadmap_0301.png" alt=""></i>
-                                        <strong class="tit">내 숨은 금융정보로 신용평가 반영!</strong>
-                                        <span class="txt">마이데이터 등록</span>
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="#" onclick="fncSetTraceLog('TYR002305','메인 로드맵향상신용성향설문','sc6227694201');fncScreenPageLink('sc3018469575'); return false;">
-                                        <i class="ico"><img src="/m/img/main/ico_roadmap_0302.png" alt=""></i>
-                                        <strong class="tit">6주간 참여하면 신용 상승의 기회가?</strong>
-                                        <span class="txt">신용성향설문</span>
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="#" onclick="fncSetTraceLog('TYR002306','메인 로드맵향상1대1코칭','sc6227694201');fncScreenPageLink('sc0940314265'); return false;">
-                                        <i class="ico"><img src="/m/img/main/ico_roadmap_0303.png" alt=""></i>
-                                        <strong class="tit">전문가가 알려주는 신용 향상 맞춤 분석</strong>
-                                        <span class="txt">1:1 코칭</span>
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="#" onclick="fncSetTraceLog('TYR002307','메인 로드맵향상신용관리타임플랜','sc6227694201');fncScreenPageLink('sc1209816267'); return false;">
-                                        <i class="ico"><img src="/m/img/main/ico_roadmap_0304.png" alt=""></i>
-                                        <strong class="tit">바로 할 수 있는 것부터 알려드려요!</strong>
-                                        <span class="txt">신용관리 타임플랜</span>
-                                    </a>
-                                </li>
-                            </ul>
-                        </li>
-                        <li class="swiper-slide"> <!-- 관리 -->
-                            <ul class="roadMap">
-                                <li>
-                                    <a href="#" onclick="fncSetTraceLog('TYR002308','메인 로드맵관리전세안심관리','sc6227694201');fncScreenPageLink('sc9218133091'); return false;">
-                                        <i class="ico"><img src="/m/img/main/ico_roadmap_0401.png" alt=""></i>
-                                        <strong class="tit">불안한 전세 세입자들을 위한 케어</strong>
-                                        <span class="txt">전세안심관리</span>
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="#" onclick="fncSetTraceLog('TYR002309','메인 로드맵관리금융명의보호','sc6227694201');fncScreenPageLink('sc9416551418'); return false;">
-                                        <i class="ico"><img src="/m/img/main/ico_roadmap_0402.png" alt=""></i>
-                                        <strong class="tit">나도 모르는 대출이? 신용조회 차단</strong>
-                                        <span class="txt">금융명의보호</span>
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="#" onclick="fncSetTraceLog('TYR002310','메인 로드맵관리자산평가','sc6227694201');fncScreenPageLink('sc3296124645'); return false;">
-                                        <i class="ico"><img src="/m/img/main/ico_roadmap_0403.png" alt=""></i>
-                                        <strong class="tit">마이데이터로 내 금융 자산 분석</strong>
-                                        <span class="txt">자산평가</span>
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="#" onclick="fncSetTraceLog('TYR002311','메인 로드맵관리내카드황금비율찾기','sc6227694201');fncScreenPageLink('sc2520717630'); return false;">
-                                        <i class="ico"><img src="/m/img/main/ico_roadmap_0404.png" alt=""></i>
-                                        <strong class="tit">13월의 월급을 위한 카드이용 가이드</strong>
-                                        <span class="txt">내 카드 황금비율찾기</span>
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="#" onclick="fncSetTraceLog('TYR002312','메인 로드맵관리신용위험도무료진단','sc6227694201');fncScreenPageLink('sc4941740667'); return false;">
-                                        <i class="ico"><img src="/m/img/main/ico_roadmap_0405.png" alt=""></i>
-                                        <strong class="tit">내 신용조회, 얼마나 자주 있었을까?</strong>
-                                        <span class="txt">신용위험도 무료 진단</span>
-                                    </a>
-                                </li>
-                            </ul>
-                        </li>
-                    </ul>
-                    <div class="pagination">
-                        <div class="bullet"><a href="#" class="on"><span></span></a></div>
-                    </div>
-                </div>
-            </div>
-        </div>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fox — Portfolio</title>
+<style>
+:root{
+  --primary:#5e6ad2; --primary-hover:#828fff; --ink:#f7f8f8; --muted:#d0d6e0;
+  --subtle:#8a8f98; --canvas:#010102; --s1:#0f1011; --s2:#141516; --s3:#18191a;
+  --hairline:#23252a; --hairline-strong:#34343a; --success:#27a644;
+}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;background:var(--canvas);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",sans-serif;
+  -webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;backdrop-filter:blur(12px);
+  background:rgba(1,1,2,.72);border-bottom:1px solid var(--hairline);z-index:10}
+nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{display:flex;gap:10px;align-items:center;font-weight:600;letter-spacing:-.4px}
+.mark{width:26px;height:26px;border-radius:7px;background:var(--primary);
+  display:grid;place-items:center;font-size:14px}
+.links{display:flex;gap:28px;color:var(--muted);font-size:14px}
+.links a:hover{color:var(--ink)}
+.btn{display:inline-block;background:var(--primary);color:#fff;padding:10px 18px;
+  border-radius:8px;font-size:14px;font-weight:500}
+.btn:hover{background:var(--primary-hover)}
+.btn.ghost{background:var(--s2);border:1px solid var(--hairline-strong);color:var(--ink)}
+.hero{padding:120px 0 80px}
+.eyebrow{color:var(--subtle);font-size:13px;font-weight:500;letter-spacing:.4px;
+  text-transform:uppercase;margin-bottom:20px}
+h1{font-size:clamp(44px,7vw,80px);line-height:1.05;letter-spacing:-3px;
+  font-weight:600;margin:0 0 24px}
+h1 .accent{color:var(--primary-hover)}
+.lead{font-size:18px;line-height:1.5;color:var(--muted);max-width:640px;margin:0 0 36px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+section{padding:72px 0;border-top:1px solid var(--hairline)}
+h2{font-size:40px;letter-spacing:-1px;font-weight:600;margin:0 0 12px}
+.sub{color:var(--muted);margin:0 0 40px;font-size:16px;line-height:1.5}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.card{background:var(--s1);border:1px solid var(--hairline);border-radius:12px;padding:28px;
+  transition:border-color .2s,background .2s}
+.card:hover{border-color:var(--hairline-strong);background:var(--s2)}
+.tag{display:inline-block;font-size:12px;color:var(--muted);border:1px solid var(--hairline-strong);
+  border-radius:9999px;padding:3px 10px;margin:0 6px 14px 0}
+.card h3{font-size:22px;font-weight:500;letter-spacing:-.4px;margin:0 0 10px}
+.card p{color:var(--muted);line-height:1.5;font-size:15px;margin:0 0 18px}
+.card a.more{color:var(--primary-hover);font-size:14px;font-weight:500}
+.skills{display:flex;flex-wrap:wrap;gap:10px}
+.skill{background:var(--s2);border:1px solid var(--hairline);border-radius:8px;
+  padding:10px 16px;font-size:14px;color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin-top:48px}
+.stat{background:var(--s1);border:1px solid var(--hairline);border-radius:12px;padding:24px}
+.stat b{display:block;font-size:36px;letter-spacing:-1px;font-weight:600}
+.stat span{color:var(--subtle);font-size:13px}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--success);margin-right:8px}
+footer{padding:48px 0 64px;border-top:1px solid var(--hairline);color:var(--subtle);font-size:14px;
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
+@media(max-width:640px){.links{display:none}.hero{padding:72px 0 56px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="logo" href="#"><span class="mark">F</span>Fox</a>
+  <div class="links"><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#about">About</a></div>
+  <a class="btn" href="https://github.com/whitefoxhoney777">GitHub</a>
+</nav></div></header>
 
-        <script>
-             $(function(){
+<main class="wrap">
+  <div class="hero">
+    <div class="eyebrow"><span class="dot"></span>Available for new projects</div>
+    <h1>복잡한 문제를<br><span class="accent">단순한 제품</span>으로.</h1>
+    <p class="lead">안녕하세요, Fox입니다. AI 에이전트와 자동화를 활용해 일상과 업무의 반복을 줄이는 도구를 만듭니다. 이 페이지는 DESIGN.md 디자인 시스템을 적용한 포트폴리오 샘플입니다.</p>
+    <div class="cta"><a class="btn" href="#projects">프로젝트 보기</a><a class="btn ghost" href="#about">소개</a></div>
+    <div class="stats">
+      <div class="stat"><b>10k</b><span>매일 걷기 목표 (보)</span></div>
+      <div class="stat"><b>24/7</b><span>자동화 루틴 운영</span></div>
+      <div class="stat"><b>1</b><span>DESIGN.md로 만든 페이지</span></div>
+    </div>
+  </div>
 
-            
-                if($('.roadMapSlide').length <= 0){ return; }
-                var roadMapSlideWrap;
-                var roadSlideTxt = ['진단', '예측', '향상', '관리'];
-                var roadSlideTrace = ['TYR002291', 'TYR002292', 'TYR002293', 'TYR002294'];
-                var roadSlideTraceEtc = ['메인 로드맵탭진단', '메인 로드맵탭예측', '메인 로드맵탭향상', '메인 로드맵탭관리'];
-                $('.roadMapSlide').each(function(){
-                    var _this = $(this).find('.slide');
-                    roadMapSlideWrap = new Swiper(_this, {
-                        loop : false,
-                        paginationClickable : true,
-                        spaceBetween : 16,
-                        slidesPerView : 'auto',
-                        resistanceRatio : 0,    //처음과 마지막 흔들림
-                        autoHeight : true,
-                        pagination : {
-                            el : $(this).find('.pagination > .bullet'),
-                            bulletElement : 'a span',
-                            bulletActiveClass : 'on',
-                            renderBullet : function(idx, obj, e){
-                                //return '<a href="#" class="' + obj + '"><span>' +  (roadSlideTxt[idx]) + '</span></a>';
-                                return '<button class=" ' + obj + ' " onclick="fncSetTraceLog(\'' + roadSlideTrace[idx] + '\',\'' + roadSlideTraceEtc[idx] + '\',\'sc6227694201\');"><span>' + (roadSlideTxt[idx]) + '</span></button>';
-                            },
-                            clickable : true,
-                        },
-                        autoplay : false,
-                        speed : 300,
-                    });
-                    roadMapSlideWrap.slideTo(1);
-                });
-            });
-        </script>
+  <section id="projects">
+    <h2>Projects</h2>
+    <p class="sub">직접 만들고 운영 중인 자동화와 실험들입니다. 내용은 자유롭게 교체하세요.</p>
+    <div class="grid">
+      <article class="card">
+        <span class="tag">Automation</span><span class="tag">AI Agent</span>
+        <h3>개인 비서 루틴</h3>
+        <p>아침 브리핑, 일정 확인, 가격 하락 알림까지 매일 반복되는 일을 에이전트가 대신 챙기는 시스템.</p>
+        <a class="more" href="https://github.com/whitefoxhoney777/simpleTest2">자세히 보기 →</a>
+      </article>
+      <article class="card">
+        <span class="tag">Health</span><span class="tag">Data</span>
+        <h3>만 보 걷기 트래커</h3>
+        <p>Apple Health 걸음수를 매일 밤 자동으로 기록하고, 6개월 7kg 감량 목표 진행 상황을 추적합니다.</p>
+        <a class="more" href="#about">자세히 보기 →</a>
+      </article>
+      <article class="card">
+        <span class="tag">Design</span><span class="tag">DESIGN.md</span>
+        <h3>이 포트폴리오</h3>
+        <p>GitHub 트렌딩 awesome-design-md의 Linear DESIGN.md 토큰(색상·타이포·간격)만으로 만든 정적 페이지.</p>
+        <a class="more" href="DESIGN.md">DESIGN.md 보기 →</a>
+      </article>
+    </div>
+  </section>
 
-    </body>
+  <section id="skills">
+    <h2>Skills</h2>
+    <p class="sub">주로 사용하는 도구와 관심 분야입니다.</p>
+    <div class="skills">
+      <span class="skill">AI Agents</span><span class="skill">Automation</span>
+      <span class="skill">JavaScript</span><span class="skill">HTML / CSS</span>
+      <span class="skill">GitHub Codespaces</span><span class="skill">일본어 학습</span>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About</h2>
+    <p class="sub">여기에 자기소개를 적어주세요. 어떤 문제를 풀고 싶은지, 어떤 방식으로 일하는지 한두 문단이면 충분합니다.</p>
+    <a class="btn" href="https://github.com/whitefoxhoney777">GitHub에서 만나기</a>
+  </section>
+</main>
+
+<footer><div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;width:100%">
+  <span>© 2026 Fox</span>
+  <span>Built with DESIGN.md · Linear design tokens</span>
+</div></footer>
+</body>
 </html>
